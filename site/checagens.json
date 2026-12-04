@@ -1,9 +1,45 @@
 {
- "atualizado": "2026-12-03 10:47 UTC",
+ "atualizado": "2026-12-04 10:28 UTC",
  "itens": [
   {
    "titulo": "É #FAKE que Banco do Brasil tomou calote de CPF fantasma dono de 112 fazendas inexistentes; caso envolveu Banco da Amazônia",
    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/03/e-fake-que-banco-do-brasil-tomou-calote-de-cpf-fantasma-dono-de-112-fazendas-inexistentes-caso-envolveu-banco-da-amazonia.ghtml",
+   "fonte": "G1 Fato ou Fake",
+   "data": "2026-12-03",
+   "veredito": "falso",
+   "temas": [
+    "G1"
+   ]
+  },
+  {
+   "titulo": "Jornal Nacional não disse que Trump autorizou invasão ao Brasil para combater o tráfico de drogas",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/03/jornal-nacional-nao-disse-que-trump-autorizou-invasao-ao-brasil-para-combater-o-trafico-de-drogas/",
+   "fonte": "Agência Lupa",
+   "data": "2026-12-03",
+   "veredito": "falso",
+   "temas": [
+    "Brasil",
+    "Estados Unidos",
+    "EUA",
+    "Jornal Nacional"
+   ]
+  },
+  {
+   "titulo": "Lula não sugeriu trocar picanha por insetos",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/03/lula-nao-sugeriu-trocar-picanha-por-insetos/",
+   "fonte": "Agência Lupa",
+   "data": "2026-12-03",
+   "veredito": "checagem",
+   "temas": [
+    "emergência climática",
+    "Luiz Inácio Lula da Silva",
+    "Meio ambiente",
+    "pecuária"
+   ]
+  },
+  {
+   "titulo": "É #FAKE que vídeo mostre afegã chorando após ter nome excluído de documentos oficiais; cena exibe paquistanesa pedindo doação",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/03/e-fake-que-video-mostre-afega-chorando-apos-ter-nome-excluido-de-documentos-oficiais-cena-exibe-paquistanesa-pedindo-doacao.ghtml",
    "fonte": "G1 Fato ou Fake",
    "data": "2026-12-03",
    "veredito": "falso",
