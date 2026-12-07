@@ -1,6 +1,39 @@
 {
- "atualizado": "2026-12-07 02:09 UTC",
+ "atualizado": "2026-12-07 22:14 UTC",
  "itens": [
+  {
+   "titulo": "É falso que Lula assinou decreto para vender terras de pequenos agricultores à China",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/07/e-falso-que-lula-assinou-decreto-para-vender-terras-de-pequenos-agricultores-a-china/",
+   "fonte": "Agência Lupa",
+   "data": "2026-12-07",
+   "veredito": "falso",
+   "temas": [
+    "agricultura",
+    "China",
+    "Lula",
+    "Meio ambiente"
+   ]
+  },
+  {
+   "titulo": "É de setembro vídeo que mostra expulsão de imigrantes em praia da Espanha",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/07/e-de-setembro-video-que-mostra-expulsao-de-imigrantes-em-praia-da-espanha/",
+   "fonte": "Agência Lupa",
+   "data": "2026-12-07",
+   "veredito": "checagem",
+   "temas": [
+    "eleição",
+    "Espanha",
+    "Europa"
+   ]
+  },
+  {
+   "titulo": "É falso que Lula pode ser preso pelos EUA em janeiro de 2027",
+   "link": "https://www.aosfatos.org/noticias/lula-preso-eua-janeiro-2027/",
+   "fonte": "Aos Fatos",
+   "data": "2026-12-07",
+   "veredito": "falso",
+   "temas": []
+  },
   {
    "titulo": "Vídeo gravado no México é usado para sugerir consumo de pombos na Argentina",
    "link": "https://www.agencialupa.org/verificacao/2026/12/04/video-gravado-no-mexico-e-usado-para-sugerir-consumo-de-pombos-na-argentina/",
