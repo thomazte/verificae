@@ -1,6 +1,51 @@
 {
- "atualizado": "2026-12-07 22:14 UTC",
+ "atualizado": "2026-12-08 20:59 UTC",
  "itens": [
+  {
+   "titulo": "É falso que polícias emitiram alerta por ‘saidinhas’ de fim de ano",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/08/e-falso-que-policias-emitiram-alerta-por-saidinhas-de-fim-de-ano/",
+   "fonte": "Agência Lupa",
+   "data": "2026-12-08",
+   "veredito": "falso",
+   "temas": [
+    "Polícia",
+    "presídios",
+    "presos",
+    "saidinha de Natal"
+   ]
+  },
+  {
+   "titulo": "É falso que governo Lula vai confiscar dinheiro da população",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/08/e-falso-que-governo-lula-vai-confiscar-dinheiro-da-populacao/",
+   "fonte": "Agência Lupa",
+   "data": "2026-12-08",
+   "veredito": "falso",
+   "temas": [
+    "Economia",
+    "imposto",
+    "reforma tributária"
+   ]
+  },
+  {
+   "titulo": "É #FAKE que mudanças nas regras previdenciárias para 2027 tenham a ver com reeleição de Lula",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-mudancas-nas-regras-previdenciarias-para-2027-tenham-a-ver-com-reeleicao-de-lula.ghtml",
+   "fonte": "G1 Fato ou Fake",
+   "data": "2026-12-08",
+   "veredito": "falso",
+   "temas": [
+    "G1"
+   ]
+  },
+  {
+   "titulo": "É #FAKE que Jornal Nacional anunciou que governo federal vai substituir carne por inseto; vídeo foi manipulado com IA",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-jornal-nacional-anunciou-que-governo-federal-vai-substituir-carne-por-inseto-video-foi-manipulado-com-ia.ghtml",
+   "fonte": "G1 Fato ou Fake",
+   "data": "2026-12-08",
+   "veredito": "falso",
+   "temas": [
+    "G1"
+   ]
+  },
   {
    "titulo": "É falso que Lula assinou decreto para vender terras de pequenos agricultores à China",
    "link": "https://www.agencialupa.org/verificacao/2026/12/07/e-falso-que-lula-assinou-decreto-para-vender-terras-de-pequenos-agricultores-a-china/",
