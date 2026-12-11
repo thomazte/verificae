@@ -1,6 +1,53 @@
 {
- "atualizado": "2026-12-09 23:45 UTC",
+ "atualizado": "2026-12-11 02:08 UTC",
  "itens": [
+  {
+   "titulo": "É falso que banho de 15 minutos a 35°C durante a gravidez equivale a fumar um cigarro",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/10/e-falso-que-banho-de-15-minutos-a-35c-durante-a-gravidez-equivale-a-fumar-um-cigarro/",
+   "fonte": "Agência Lupa",
+   "data": "2026-12-10",
+   "veredito": "falso",
+   "temas": [
+    "Ministério da Saúde",
+    "Saúde"
+   ]
+  },
+  {
+   "titulo": "É falso que vídeo mostre retorno de Flávio Bolsonaro ao Brasil",
+   "link": "https://www.agencialupa.org/verificacao/2026/12/10/e-falso-que-video-mostre-retorno-de-flavio-bolsonaro-ao-brasil/",
+   "fonte": "Agência Lupa",
+   "data": "2026-12-10",
+   "veredito": "falso",
+   "temas": [
+    "Eleição 2026",
+    "Flávio Bolsonaro",
+    "Luiz Inácio Lula da Silva",
+    "TV Globo"
+   ]
+  },
+  {
+   "titulo": "Golpe usa imagem de IA de Drauzio Varella para vender cápsulas sem registro na Anvisa",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/10/golpe-usa-imagem-de-ia-de-drauzio-varella-para-vender-capsulas-sem-registro-na-anvisa/",
+   "fonte": "Agência Lupa",
+   "data": "2026-12-10",
+   "veredito": "checagem",
+   "temas": [
+    "Drauzio Varella",
+    "Golpe em redes sociais",
+    "Saúde",
+    "Será que é Golpe"
+   ]
+  },
+  {
+   "titulo": "É #FAKE que Atacadão adotou caixas de autoatendimento após aprovação da escala 5x2; sistema existe desde 2018",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/10/e-fake-que-atacadao-adotou-caixas-de-autoatendimento-apos-aprovacao-da-escala-5x2-sistema-existe-desde-2018.ghtml",
+   "fonte": "G1 Fato ou Fake",
+   "data": "2026-12-10",
+   "veredito": "falso",
+   "temas": [
+    "G1"
+   ]
+  },
   {
    "titulo": "É falso que escala 5×2 aumenta jornada diária, corta horas extras e obriga folga às quartas",
    "link": "https://www.agencialupa.org/verificacao/2026/12/09/e-falso-que-escala-5x2-aumenta-jornada-diaria-corta-horas-extras-e-obriga-folga-as-quartas/",
