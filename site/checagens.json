@@ -1,6 +1,57 @@
 {
- "atualizado": "2026-12-16 03:59 UTC",
+ "atualizado": "2026-12-16 19:12 UTC",
  "itens": [
+  {
+   "titulo": "Site usa nome da Sadia para aplicar golpe do “kit de natal”",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/16/site-usa-nome-da-sadia-para-aplicar-golpe-do-kit-de-natal/",
+   "fonte": "Agência Lupa",
+   "data": "2026-12-16",
+   "veredito": "checagem",
+   "temas": [
+    "Golpe do prêmio",
+    "Golpe do quiz",
+    "Golpe do site falso",
+    "golpes em redes sociais"
+   ]
+  },
+  {
+   "titulo": "Posts usam imagens descontextualizadas para associar Maranhão à pobreza e criticar ação contra Havan",
+   "link": "https://www.agencialupa.org/jornalismo/2026/12/16/posts-usam-imagens-descontextualizadas-para-associar-maranhao-a-pobreza-e-criticar-acao-contra-havan/",
+   "fonte": "Agência Lupa",
+   "data": "2026-12-16",
+   "veredito": "enganoso",
+   "temas": [
+    "Havan",
+    "Maranhão",
+    "pobreza"
+   ]
+  },
+  {
+   "titulo": "Vídeo de briga em refeitório não foi gravado em fábrica da BYD na Bahia",
+   "link": "https://www.aosfatos.org/noticias/video-briga-refeitorio-fabrica-byd-bahia/",
+   "fonte": "Aos Fatos",
+   "data": "2026-12-16",
+   "veredito": "checagem",
+   "temas": []
+  },
+  {
+   "titulo": "É falso que tornado atingiu Pernambuco em 13 de dezembro de 2026",
+   "link": "https://www.aosfatos.org/noticias/tornado-pernambuco-13-dezembro-2026/",
+   "fonte": "Aos Fatos",
+   "data": "2026-12-16",
+   "veredito": "falso",
+   "temas": []
+  },
+  {
+   "titulo": "É #FAKE que Janja tenha sido excluída de foto oficial com primeiras-damas do G20",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/16/e-fake-que-janja-tenha-sido-excluida-de-foto-oficial-com-primeiras-damas-do-g20.ghtml",
+   "fonte": "G1 Fato ou Fake",
+   "data": "2026-12-16",
+   "veredito": "falso",
+   "temas": [
+    "G1"
+   ]
+  },
   {
    "titulo": "É falso que vídeo de briga entre trabalhadores mostre protesto na fábrica da BYD na Bahia",
    "link": "https://www.agencialupa.org/verificacao/2026/12/15/e-falso-que-video-de-briga-entre-trabalhadores-mostre-protesto-na-fabrica-da-byd-na-bahia/",
