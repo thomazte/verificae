@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18 15:28 UTC",
+ "atualizado": "2026-12-18 23:58 UTC",
  "itens": [
   {
    "titulo": "É falso que Janja foi excluída de foto oficial do G20",
@@ -8,6 +8,24 @@
    "data": "2026-12-18",
    "veredito": "falso",
    "temas": []
+  },
+  {
+   "titulo": "É falso post em que Lula diz que aulas de candomblé serão obrigatórias",
+   "link": "https://www.aosfatos.org/noticias/lula-aulas-candomble-obrigatorias/",
+   "fonte": "Aos Fatos",
+   "data": "2026-12-18",
+   "veredito": "falso",
+   "temas": []
+  },
+  {
+   "titulo": "É #FAKE que governo Lula vendeu distribuidora de gás da Bahia à China; negócio foi com grupo do Japão e não tirou controle estadual",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/18/e-fake-que-governo-lula-vendeu-distribuidora-de-gas-da-bahia-a-china-negocio-foi-com-grupo-do-japao-e-nao-tirou-controle-estadual.ghtml",
+   "fonte": "G1 Fato ou Fake",
+   "data": "2026-12-18",
+   "veredito": "falso",
+   "temas": [
+    "G1"
+   ]
   },
   {
    "titulo": "Vídeo de Lula aplaudido por representantes internacionais é de evento do G20 em 2024",
