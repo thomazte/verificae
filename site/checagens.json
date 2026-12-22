@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21 18:20 UTC",
+ "atualizado": "2026-12-22 02:28 UTC",
  "itens": [
   {
    "titulo": "Não é recente vídeo que mostra Flávio Bolsonaro desembarcando em SP",
@@ -8,6 +8,16 @@
    "data": "2026-12-21",
    "veredito": "checagem",
    "temas": []
+  },
+  {
+   "titulo": "É #FAKE mensagem de WhatsApp cobrando taxa de embarque da Gol; trata-se de golpe",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/21/e-fake-mensagem-de-whatsapp-cobrando-taxa-de-embarque-da-gol-trata-se-de-golpe.ghtml",
+   "fonte": "G1 Fato ou Fake",
+   "data": "2026-12-21",
+   "veredito": "falso",
+   "temas": [
+    "G1"
+   ]
   },
   {
    "titulo": "É falso que Janja foi excluída de foto oficial do G20",
