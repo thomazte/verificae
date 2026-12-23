@@ -1,6 +1,24 @@
 {
- "atualizado": "2026-12-23 00:51 UTC",
+ "atualizado": "2026-12-23 16:04 UTC",
  "itens": [
+  {
+   "titulo": "É falso que Janja anunciou compra de casa de luxo à beira-mar",
+   "link": "https://www.aosfatos.org/noticias/janja-compra-casa-luxo-beira-mar/",
+   "fonte": "Aos Fatos",
+   "data": "2026-12-23",
+   "veredito": "falso",
+   "temas": []
+  },
+  {
+   "titulo": "Em seu último aniversário, Clint Eastwood foi alvo de Fake News com foto manipulada com IA",
+   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/22/e-fake-foto-de-ultimo-aniversario-de-clint-eastwood-com-atores-renomados.ghtml",
+   "fonte": "G1 Fato ou Fake",
+   "data": "2026-12-23",
+   "veredito": "checagem",
+   "temas": [
+    "G1"
+   ]
+  },
   {
    "titulo": "Não é recente vídeo que mostra Flávio Bolsonaro desembarcando em SP",
    "link": "https://www.aosfatos.org/noticias/video-flavio-bolsonaro-desembarcando-sp/",
